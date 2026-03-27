@@ -1,0 +1,16 @@
+name: "Kits"
+main: com.kits.vexxar99.Main
+api: "1.0.0"
+author: vexxar99
+version: "1.0.0-DEV"
+website: "github.com/vexxar12"
+
+commands:
+  kits:
+    usage: "/kits"
+    permission: kits.command
+    description: "Меню выбора наборов"
+
+permissions:
+  kits.command:
+    default: true
